@@ -1,0 +1,3 @@
+[submodule "a7c2-tools"]
+	path = a7c2-tools
+	url = git@github.com:QAQLeonard/a7c2-tools.git
