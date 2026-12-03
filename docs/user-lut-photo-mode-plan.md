@@ -123,8 +123,7 @@ Goal: a synced checkout, a working offline environment, a documented camera base
 verified full-body backups. No camera modifications.
 
 ### 0.1 Sync the repo and create the branch
-- `git fetch` in `/home/spak/dev/a7c2-tools`. The local checkout is currently 2 commits
-  behind `origin/main`; fast-forward to `origin/main` (expect HEAD `e3b2759`).
+- `git fetch` in `/home/spak/dev/a7c2-tools`.
 - Verify clean tree: `git status` shows no local changes.
 - Create the branch now (project rule: develop future changes on feature branches):
   `git checkout -b feature/user-lut-photo main`
